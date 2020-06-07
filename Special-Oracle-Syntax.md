@@ -24,4 +24,5 @@ Listing a table's columns
 select column_name, data_type, column_id from all_tab_colukns
 where owner = 'SMEAGOL'
    and table_name = 'EMP'
- 
+
+### SUM OVER()
