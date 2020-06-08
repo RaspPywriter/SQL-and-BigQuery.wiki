@@ -13,3 +13,10 @@ SUBSTR( string, start_position [, length ] )
 Example: 
 SELECT <col1name>, <col2name> from <tablename>
 ORDER BY SUBSTR(<col1name>,length(<col1name>)-2)
+
+#### Translate
+Returns the string from the first argument after the characters specified in the second argument are translated into the characters specified in the third argument.
+
+Syntax 
+TRANSLATE(string, characters, translations)
+
