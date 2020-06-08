@@ -5,3 +5,15 @@
 #### DAYOFYEAR
 
 #### DAYS
+
+#### HOUR
+
+#### DAY
+
+#### MINUTE
+
+#### YEAR
+
+#### MONTH
+
+#### SECOND
