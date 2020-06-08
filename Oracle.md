@@ -28,3 +28,5 @@ where owner = 'SMEAGOL'
 #### SUM OVER()
 
 #### TO_CHAR
+
+#### LAST_DAY
