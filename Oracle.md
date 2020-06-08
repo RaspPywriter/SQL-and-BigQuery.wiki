@@ -31,6 +31,10 @@ where owner = 'SMEAGOL'
 
 #### LAST_DAY
 
-### TRUNC
+#### TRUNC
 
 #### ADD_MONTHS
+
+#### Dual table
+
+#### TO_NUMBER
