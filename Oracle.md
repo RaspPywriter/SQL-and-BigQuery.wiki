@@ -30,3 +30,7 @@ where owner = 'SMEAGOL'
 #### TO_CHAR
 
 #### LAST_DAY
+
+### TRUNC
+
+#### ADD_MONTHS
