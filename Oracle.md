@@ -38,3 +38,5 @@ where owner = 'SMEAGOL'
 #### Dual table
 
 #### TO_NUMBER
+
+#### NEXT_DAY
