@@ -4,4 +4,8 @@
 
 #### DATE_FORMAT
 
-### ADDDATE
+#### ADDDATE
+
+#### MONTHNAME
+
+#### DAYNAME
