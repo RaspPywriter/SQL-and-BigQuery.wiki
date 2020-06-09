@@ -42,3 +42,11 @@ where owner = 'SMEAGOL'
 #### NEXT_DAY
 
 #### LEAD OVER
+
+#### LAG OVER
+ 
+#### ROW_NUMBER OVER
+
+#### DENSE RANK()
+
+#### PARTITION BY
