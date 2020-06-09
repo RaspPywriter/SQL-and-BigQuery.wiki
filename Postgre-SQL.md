@@ -7,3 +7,5 @@
 #### GENERATE_SERIES
 
 #### DATE_TRUNC
+
+#### EXTRACT
