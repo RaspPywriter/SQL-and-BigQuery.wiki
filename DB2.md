@@ -1,5 +1,7 @@
 ### Special DB2 Functionality
 
+#### MONTHNAME
+
 #### DAYNAME
 
 #### DAYOFYEAR
