@@ -50,3 +50,7 @@ where owner = 'SMEAGOL'
 #### DENSE RANK()
 
 #### PARTITION BY
+
+#### CONNECT BY
+
+#### WITH
