@@ -27,6 +27,9 @@ where owner = 'SMEAGOL'
 
 #### SUM OVER()
 
+#### ROLLUP
+#### grouping
+
 #### TO_CHAR
 
 #### LAST_DAY
