@@ -19,3 +19,5 @@
 #### MONTH
 
 #### SECOND
+
+#### CURRENT_DATE
