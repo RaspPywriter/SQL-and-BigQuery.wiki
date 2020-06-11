@@ -57,3 +57,5 @@ where owner = 'SMEAGOL'
 #### CONNECT BY
 
 #### WITH
+
+#### SYS_CONNECT_BY_PATH
