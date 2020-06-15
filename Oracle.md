@@ -21,13 +21,14 @@ when not matched then
 
 #### All_Tab_Columns
 Listing a table's columns
-select column_name, data_type, column_id from all_tab_colukns
+select column_name, data_type, column_id from all_tab_columns
 where owner = 'SMEAGOL'
    and table_name = 'EMP'
 
 #### SUM OVER()
 
 #### ROLLUP
+
 #### grouping
 
 #### TO_CHAR
@@ -59,6 +60,5 @@ where owner = 'SMEAGOL'
 #### WITH
 
 #### SYS_CONNECT_BY_PATH
-
 
 #### MODEL
