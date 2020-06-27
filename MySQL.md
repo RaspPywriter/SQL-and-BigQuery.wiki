@@ -129,3 +129,16 @@ MONTHNAME( date )
 SELECT MONTHNAME("2020-09-3"); --> returns September
 
 #### DAYNAME
+
+This function returns the name of the day in a given date.
+
+**Parameters for DAYNAME() function:**
+
+DAYNAME( date )
+
+**date:** This is the date that will be processed and have the day returned.
+
+**Examples of DAYNAME**
+
+SELECT DAYNAME("2020-09-3"); --> returns Thursday
+
