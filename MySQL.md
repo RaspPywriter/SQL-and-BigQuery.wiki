@@ -1,6 +1,6 @@
 ### Special MySQL Functionality
 
-#### DATE_ADD
+#### DATE_ADD (ADDDATE() is the equivalent of this function)
 This is a function that adds a unit of time to an existing date. 
 The format of the function is:
 
@@ -17,11 +17,12 @@ DATE_ADD(date, INTERVAL value, addunit)
 If a time after the supplied data is needed, then the value should be positive. Note, for any units that use time, if you do not supply a time (see example below on how to add time), it will default to 12:00 am. 
 
 **Examples of DATE_ADD**
+
 SELECT DATE_ADD("2020-01-01", INTERVAL 47 DAY);
 SELECT DATE_ADD("2019-12-01 09:34:21", INTERVAL -30 DAY_HOUR);
 
 
-#### DATE_FORMAT
+#### DATE_FORMAT()
 This is a MySQL function that formats a date per the user's specifications. 
 
 The format of DATE_FORMAT() is:
@@ -107,8 +108,24 @@ DATE_FORMAT(date, format)
 %T	Time in 24 hour format (hh:mm:ss)
 
 
-#### ADDDATE
+**Examples of DATE_FORMAT()**
+
+SELECT DATE_FORMAT("2020-03-15", "%W %M %e %Y"); --> returns: Sunday March 15 2020
+
+SELECT DATE_FORMAT('2007-10-04 22:23:00', "%W %M %e %Y %l"); --> returns: Thursday October 4 2007 10
 
 #### MONTHNAME
+
+This function returns the name of the month.
+
+**Parameters for MONTHNAME() function:**
+
+MONTHNAME( date )
+
+**date:** This is the date that will be processed and have the month returned.
+
+**Examples of MONTHNAME**
+
+SELECT MONTHNAME("2020-09-3"); --> returns September
 
 #### DAYNAME
