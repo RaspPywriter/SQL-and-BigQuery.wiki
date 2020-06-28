@@ -17,6 +17,9 @@ when not matched then
 
 ### SUBSTR
 The SUBSTR function will return the requested number of characters from a specified start and end position
+
+##### Languages that have substr function: SQL Server (substring), Oracle, DB2, MySQL, PostgreSQL (substring)
+
 #### Syntax
 SUBSTR( string, start_position [, length ] )
 
@@ -33,6 +36,9 @@ ORDER BY SUBSTR(<col1name>,length(<col1name>)-2)
 
 #### Translate
 Returns the string from the first argument after the characters specified in the second argument are translated into the characters specified in the third argument.
+
+##### Languages that have translate function: SQL Server (substring), Oracle, DB2, PostgreSQL (substring), 
+
 
 Syntax 
 TRANSLATE(string, characters, translations)
