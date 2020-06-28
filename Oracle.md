@@ -1,6 +1,6 @@
-### This page will focus on Oracle-specific syntax
+#### This page will focus on Oracle-specific syntax
 
-#### ROWNUM
+### ROWNUM
 Returning a specified number of rows. 
 
 **Example of ROWNUM**
@@ -16,7 +16,30 @@ select column_name, data_type, column_id from all_tab_columns
 where owner = 'SMEAGOL'
    and table_name = 'EMP'
 
-#### SUM OVER()
+### OVER()
+
+The OVER analytic_clause is used to operate on a query result set. It is computed last, so after the different grouping/where/having clauses, the over clause is processed. You can specify analytic functions with this clause in the select list or ORDER BY clause. Can use OVER with a number of different analytic functions (SUM, AVG, etc). And you can add clauses inside the () of over, such as PARTITION. If you leave the parentheses empty, then the OVER clause will apply over the entire results set. 
+
+#### Syntax of OVER()
+( [PARTITION BY <...>] [ORDER BY <....>] [<window_clause>] )
+
+
+#### Examples
+SUM(salary) OVER (PARTITION BY manager_id ORDER BY salary
+
+This returns the salary of the reports for each manager  
+
+SELECT empno, deptno, sal,
+       AVG(sal) OVER () AS avg_sal
+
+   EMPNO     DEPTNO        SAL    AVG_SAL
+---------- ---------- ---------- ----------
+   7369       20         800      2073.21429
+   7499       30         1600     2073.21429
+
+
+This example returns the same value for AVG_SAL for each row
+
 
 #### ROLLUP
 
