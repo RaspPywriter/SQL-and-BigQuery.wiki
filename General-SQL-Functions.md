@@ -1,6 +1,6 @@
 The following functions are in SQL and some (or all) of the other DB-specific languages. I am only considering these languages: Oracle, DB2, MySQL, SQL Server, PostgreSQL because those are the languages I have experience in and if no
 
-#### Merge
+### Merge
 
 This statement is used to conditionally insert, update, or delete records in a table depending on whether or not corresponding records exist. If a record exists, then update it, if not, insert it. 
 
@@ -34,7 +34,7 @@ Example:
 SELECT <col1name>, <col2name> from <tablename>
 ORDER BY SUBSTR(<col1name>,length(<col1name>)-2)
 
-#### Translate
+### Translate
 Returns the string from the first argument after the characters specified in the second argument are translated into the characters specified in the third argument.
 
 ##### Languages that have translate function: SQL Server, Oracle, DB2, PostgreSQL 
