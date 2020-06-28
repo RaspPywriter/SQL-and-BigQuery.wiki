@@ -8,6 +8,5 @@ This is where I'm storing notes, not only about the methods used in my projects,
 
 ### [[DB2]]
 
-### General SQL 
+### [[General SQL|General-SQL-Functions]] 
 
-#### [[SQL String Functions|SQL-String-Functions]]
