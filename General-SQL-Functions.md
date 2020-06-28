@@ -37,7 +37,7 @@ ORDER BY SUBSTR(<col1name>,length(<col1name>)-2)
 #### Translate
 Returns the string from the first argument after the characters specified in the second argument are translated into the characters specified in the third argument.
 
-##### Languages that have translate function: SQL Server (substring), Oracle, DB2, PostgreSQL (substring), 
+##### Languages that have translate function: SQL Server, Oracle, DB2, PostgreSQL 
 
 
 Syntax 
